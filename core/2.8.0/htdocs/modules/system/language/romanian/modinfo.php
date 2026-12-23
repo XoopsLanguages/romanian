@@ -82,4 +82,5 @@ define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Activați sistemul de gestionare a meniu
 // XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Activați administrarea limbilor');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Gestionați registrul de locale, pachetele de limbă, verificările de stare și suprascrierile de traducere ale site-ului.');
+define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', 'Pornire în limba browserului');
 define('_MI_SYSTEM_BNAME14', 'Comutator de limbă');

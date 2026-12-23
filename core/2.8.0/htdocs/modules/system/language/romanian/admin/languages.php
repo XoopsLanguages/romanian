@@ -2,7 +2,7 @@
 
 define('_AM_SYSTEM_LANGUAGES_FLAG', 'Steagul (opțional)');
 define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'Steagul automat (în funcție de limbă)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Un steag este atribuit automat. Alegeți un PNG local din imagini/steaguri pentru a-l înlocui sau ștergeți numele fișierului pentru a restabili alegerea automată.');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Un steag este atribuit automat. Alegeți altul din images/flags sau steagul automat pentru a reveni.');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'Descărcați rezultatele');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'Descărcat și instalat');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'ZIP trimis către browser (neinstalat)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', 'Fișierele sursă %d au fost actual
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'Previzualizarea codului');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'Filtrați după numele sau codul limbii');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'Selectat (inclusiv rândurile ascunse):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'Afișați vizitatorilor noi limba browserului lor, dacă este activată aici');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'În caz contrar, vizitatorii noi văd limba implicită. Blocul de limbă și limba din profilul utilizatorului au întotdeauna prioritate.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'Ștergeți memoria cache de traducere');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'Actualizează traducerile după editări manuale. De asemenea, șterge toată memoria cache de ieșire Smarty randată.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'Cache-urile de ieșire Smarty de traducere și randate au fost șterse.');
