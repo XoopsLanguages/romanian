@@ -51,3 +51,8 @@ define('_BANNERS_LOGIN_OK', 'OK');
 
 //2.7.1 backfilled translations
 define('_BANNERS_LOGGEDOUT', 'Deconectat de la panoul de publicitate');
+
+// ---- scaffolded for [romanian] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'Vă deconectați din zona de clienți pentru bannere?');
+define('_BANNERS_LOGGED_OUT', 'V-ați deconectat din zona de clienți pentru bannere.');
+define('_BANNERS_SEND_STATS_CONFIRM', 'Trimiteți statisticile pentru bannerul %d la adresa de e-mail a contului dumneavoastră?');

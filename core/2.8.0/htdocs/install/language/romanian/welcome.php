@@ -19,7 +19,7 @@ $content = '
 <h3>Cerințe</h3>
 <ul>
     <li>WWW Server (<a href="https://www.apache.org/" rel="external">Apache</a>, <a href="https://www.nginx.com/" rel="external">NGINX</a>, IIS etc)</li>
-    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.2 sau mai mare, 8.4+ recomandat</li>
+    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.4 sau mai mare, 8.5+ recomandat</li>
     <li><a href="https://www.mysql.com/" rel="external">MySQL</a> 5.7.8 sau mai mare, 8.4.5+ recomandat </li>
 </ul>
 <h3>Înainte de tine install</h3>

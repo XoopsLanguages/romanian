@@ -11,7 +11,7 @@ define('_AM_TH_AGENT', 'AGENT');
 define('_AM_TH_TYPE', 'Tip');
 define('_AM_TH_DESCRIPTION', 'Descriere');
 define('_AM_TH_BADIPS','IP-uri proaste<br><br><span style="font-weight:normal;">Scrieți fiecare IP o linie<br>blank înseamnă că toate IP-urile sunt permise</span>');
-define('_AM_TH_GROUP1IPS','IP-uri permise pentru grup=1<br><br><span style="font-weight:normal;">Scrieți fiecare IP o linie.<br>192.168. înseamnă 192.168.*<br>blank înseamnă că toate IP-urile sunt permise</span>');
+define('_AM_TH_GROUP1IPS','IP-uri permise pentru Grupul=1<br><br><span style="font-weight:normal;">Introduceți câte o adresă sau un prefix pe linie. Prefixele se termină cu un punct sau cu două puncte (192.168. sau 2001:db8:).<br>Includeți IP-ul dumneavoastră curent sau lăsați câmpul gol pentru a permite toate IP-urile.</span>');
 define('_AM_LABEL_COMPACTLOG', 'Jurnal compact');
 define('_AM_BUTTON_COMPACTLOG', 'Compactați!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'Înregistrările duplicate (IP, Tip) vor fi eliminate');
@@ -68,3 +68,6 @@ define('_AM_ADMINSTATS_LAST_MONTH', 'Luna trecută');
 define('_AM_ADMINSTATS_LAST_WEEK', 'Săptămâna trecută');
 define('_AM_ADMINSTATS_LAST_DAY', 'Ieri');
 define('_AM_ADMINSTATS_LAST_HOUR', 'Ultima oră');
+
+// ---- scaffolded for [romanian] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'Niciuna dintre liste nu a fost salvată. Introduceți adrese sau prefixe valide pentru Grupul 1 care includ IP-ul dumneavoastră curent sau lăsați câmpul gol pentru a permite toate IP-urile.');

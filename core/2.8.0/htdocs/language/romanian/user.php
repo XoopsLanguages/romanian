@@ -123,3 +123,21 @@ define('_US_DESCRIPTIONMAX', 'Lungime maximă: %s');
 
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', 'Sigur doriți să vă deconectați?');
+
+// ---- scaffolded for [romanian] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'Parola conține un caracter care nu poate fi folosit.');
+define('_US_PWDTOOLONG', 'Parola depășește lungimea maximă.');
+define('_US_FORGETDEVICES', 'Uită dispozitivele memorate');
+define('_US_FORGETDEVICES_CONFIRM', 'Doriți să opriți conectarea automată pe toate dispozitivele care rețin acest cont? Fiecare va cere parola dumneavoastră data viitoare. Sesiunile deja deschise pe alte dispozitive rămân deschise până la încheierea lor; schimbați-vă parola pentru a le încheia și pe acestea.');
+define('_US_FORGETDEVICES_DONE', 'Dispozitivele dumneavoastră memorate au fost uitate. Fiecare va cere parola data viitoare.');
+define('_US_FORGETDEVICES_FAILED', 'Dispozitivele dumneavoastră memorate nu au putut fi uitate. Încercați din nou mai târziu.');
+define('_US_REMEMBER_NOT_CLEARED', 'O autentificare memorată pe acest dispozitiv nu a putut fi ștearsă de pe server. Proprietarul o poate opri din „Uită dispozitivele memorate” din setările contului său.');
+define('_US_LOGOUT_UNCONFIRMED', 'Acest dispozitiv este deconectat, dar site-ul nu a putut confirma că autentificarea memorată a fost anulată. Dacă bănuiți că cookie-ul a fost copiat, folosiți „Uită dispozitivele memorate” sau schimbați-vă parola.');
+define('_US_REMEMBER_NOT_SAVED', 'Sunteți conectat, dar acest dispozitiv nu a putut fi memorat. Vi se va cere parola data viitoare.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'Webmasteri');
+define('_US_GROUP_USERS', 'Utilizatori înregistrați');
+define('_US_GROUP_ANONYMOUS', 'Utilizatori anonimi');
+define('_US_LANGUAGE', 'Limbă');
+define('_US_LANGUAGE_DESC', 'Selectați limba folosită pentru contul dvs.');

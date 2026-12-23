@@ -37,3 +37,6 @@ define('_CONTINUE', 'Continuare');
 define('XOOPS_ERROR_ENCOUNTERED', 'Eroare');
 define('XOOPS_ERROR_SEE_BELOW', 'Vedeți mai jos mesajele.');
 define('_FILE_ACCESS_ERROR', 'Nu s-a putut accesa fișierul %s');
+
+// ---- scaffolded for [romanian] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'Comută navigarea');

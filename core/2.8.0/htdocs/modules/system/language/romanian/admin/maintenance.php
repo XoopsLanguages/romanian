@@ -63,3 +63,7 @@ define('_AM_SYSTEM_MAINTENANCE_CHOICE2', 'Verifică tabelul/tabelele');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE4', 'Analizează tabelul/tabelele');
 define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'înregistrare/înregistrări');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE1', 'Optimizează tabelul/tabelele');
+
+// ---- scaffolded for [romanian] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'Directorul pentru dump nu a putut fi creat sau protejat, deci nu a fost scris niciun dump.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'Dump-ul a fost scris, dar permisiunile sale nu au putut fi restrânse la proprietar (0600). Verificați fișierul înainte de a-l lăsa pe server.');

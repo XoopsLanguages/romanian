@@ -48,3 +48,13 @@ define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', 'Blocul „Conținut în aștept
 
 //2.7.1 backfilled translations
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'Înălțimea blocului (linii)');
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'Limbă');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'Afișarea limbilor');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'Grilă de steaguri');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'Steaguri și nume native');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'Doar nume native');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'Listă derulantă');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'Coloane (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'Lățimea steagului în pixeli (16–48)');

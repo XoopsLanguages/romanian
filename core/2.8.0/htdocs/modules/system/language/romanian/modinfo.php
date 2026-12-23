@@ -79,7 +79,7 @@ define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', 'Mesaj privat');
 define('_MI_SYSTEM_MENUS_ACTIVE', 'Activați sistemul de meniu');
 define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Activați sistemul de gestionare a meniurilor încorporat pentru navigarea pe site');
 
-//2.8.0
+// XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Activați administrarea limbilor');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Gestionați registrul de locale, pachetele de limbă, verificările de stare și suprascrierile de traducere ale site-ului.');
 define('_MI_SYSTEM_BNAME14', 'Comutator de limbă');

@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'Linkuri');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'Elemente');
+
+// ---- scaffolded for [romanian] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'Niciun aviz de securitate publicat nu vizează o versiune instalată (verificat cu Packagist).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Verificarea avizelor de securitate nu este disponibilă.');

@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'Dezactivare comentarii');
 define('_CM_USER', 'Nume');
 define('_CM_EMAIL', 'E-mail');
 define('_CM_URL', 'Site web');
+
+// ---- scaffolded for [romanian] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'Comentariul nu a putut fi salvat.');

@@ -39,3 +39,9 @@ define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', 'Lățime:');
 define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', 'Înălțime:');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'Link wiki');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'Pagină wiki:');
+
+// ---- scaffolded for [romanian] from english/htdocs/class/xoopseditor/sceditor/language/english.php ----
+define('_XOOPS_EDITOR_SCEDITOR_MP3', 'Audio MP3');
+define('_XOOPS_EDITOR_SCEDITOR_MP3_PROMPT', 'URL MP3 (https://.../fisier.mp3):');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_FAILED', 'Imaginea nu a putut fi încărcată:');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_TOOBIG', 'Imaginea este mai mare decât permite această categorie de imagini.');

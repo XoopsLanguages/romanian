@@ -148,3 +148,6 @@ define('_AM_SYSTEM_USERS_USERSFOUND', '%s utilizator(i) găsit(i)');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'Nu există un astfel de utilizator');
+
+// ---- scaffolded for [romanian] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', 'Adresa de e-mail nu este validă');

@@ -311,3 +311,33 @@ define('_MD_AM_TWOFACTORMODE', 'Autentificare în doi pași');
 define('_MD_AM_TWOFACTORMODEDSC', 'Dezactivat pune pe pauză fiecare verificare a celui de-al doilea factor, păstrând înregistrarea fiecărui membru. Opțional permite membrilor să înregistreze o aplicație de autentificare sau coduri prin e-mail, și verifică membrii deja înregistrați.');
 define('_MD_AM_TWOFACTORMODE_OFF', 'Dezactivat (în pauză)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'Opțional');
+
+// ---- scaffolded for [romanian] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', 'Editoare');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'Butoanele barei de instrumente SCEditor');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'Butoanele afișate în bara de instrumente SCEditor. Ele își păstrează ordinea și gruparea standard; debifați un buton pentru a-l ascunde. Butonul mp3 apare doar cât timp extensia mp3 este activată în config.php al textsanitizer (xoops_data/configs/textsanitizer/).');
+define('_MD_AM_SCEDITOR_PLUGINS', 'Pluginuri SCEditor');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', 'Pluginuri SCEditor opționale de încărcat: autosave (restaurează textul netrimis), autoyoutube (transformă linkurile YouTube lipite în videoclipuri), plaintext (lipire ca text simplu), undo (istoric anulare/refacere).');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'Activați emoticoanele în SCEditor?');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', 'Afișează butonul de emoticoane și transformă codurile smiley în imagini în timpul tastării. Smiley-urile provin din Sistem > Smiley-uri.');
+define('_MD_AM_SCEDITOR_RESIZE', 'Permiteți redimensionarea SCEditor?');
+define('_MD_AM_SCEDITOR_RESIZEDSC', 'Permite utilizatorilor să tragă marginea de jos pentru a redimensiona editorul.');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', 'SCEditor să crească odată cu conținutul?');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', 'Mărește automat înălțimea editorului pe măsură ce textul crește.');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'Activați verificarea ortografică în SCEditor?');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', 'Folosește verificarea ortografică a browserului în timpul tastării.');
+define('_MD_AM_SCEDITOR_WIDTH', 'Lățimea SCEditor');
+define('_MD_AM_SCEDITOR_WIDTHDSC', 'Lățime implicită, de exemplu 600px sau 100%. Un modul care își stabilește propria lățime o păstrează.');
+define('_MD_AM_SCEDITOR_HEIGHT', 'Înălțimea SCEditor');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', 'Înălțime implicită, de exemplu 400px. Un modul care își stabilește propria înălțime o păstrează.');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'Categoria de imagini pentru plasarea în SCEditor');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'ID-ul categoriei de imagini care primește imaginile plasate sau lipite în editor (vezi Sistem > Imagini). 0 dezactivează această funcție. Pot plasa imagini doar utilizatorii autentificați care au voie să încarce în acea categorie.');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— Implicit al sitului —');

@@ -276,3 +276,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [romanian] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'Afișează parola');
+define('_HIDE_PASSWORD', 'Ascunde parola');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'Contul nu a fost salvat: nivelul său curent nu a putut fi citit. Încercați din nou.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'Contul nu a fost activat: dispozitivele memorate nu au putut fi uitate. Încercați din nou.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'Contul nu a fost salvat: nivelul său a fost modificat între timp de altcineva. Reîncărcați contul și încercați din nou.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'Contul nu a putut fi salvat.');
